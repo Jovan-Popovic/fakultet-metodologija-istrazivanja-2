@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Environments
+.venv/
+venv/
+env/
+
+# Caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Build
+*.egg-info/
+dist/
+build/
+
+# Survey dataset (downloaded via `poetry run mi2 download`, ~140 MB)
+# See data/README.md for download links and required filenames.
+data/*.csv
+data/*.pdf
+data/*.zip
+
+# Generated artifacts (regenerable from `poetry run mi2 all`)
+results/figures/*.png
+results/tables/*.csv
+!results/figures/.gitkeep
+!results/tables/.gitkeep
+
+# Research paper, not part of the analysis code.
+rad/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
